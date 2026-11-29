@@ -15,6 +15,7 @@ No setup needed. Each badge opens the file in a free online Python editor and ru
 | [`export_csv.py`](./export_csv.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/export_csv.py) |
 | [`export_docx.py`](./export_docx.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/export_docx.py) |
 | [`export_excel.py`](./export_excel.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/export_excel.py) |
+| [`export_html.py`](./export_html.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/export_html.py) |
 | [`export_txt.py`](./export_txt.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/export_txt.py) |
 | [`import_docx.py`](./import_docx.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/import_docx.py) |
 | [`import_excel.py`](./import_excel.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/import_excel.py) |
