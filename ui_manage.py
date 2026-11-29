@@ -1,0 +1,85 @@
+# -*- coding: utf-8 -*-
+
+import tkinter as tk
+from tkinter import ttk
+
+class ManageFrame(tk.Frame):
+
+    def __init__(
+            self,
+            parent
+    ):
+
+        super().__init__(parent)
+
+        self.build_ui()
+
+    def build_ui(self):
+
+        tk.Label(
+
+            self,
+
+            text="مدیریت کارت‌ها",
+
+            font=("Tahoma",14)
+
+        ).pack(
+            pady=10
+        )
+
+        columns=(
+
+            "question",
+
+            "box",
+
+            "category"
+
+        )
+
+        self.tree=ttk.Treeview(
+
+            self,
+
+            columns=columns,
+
+            show="headings"
+
+        )
+
+        self.tree.heading(
+            "question",
+            text="سوال"
+        )
+
+        self.tree.heading(
+            "box",
+            text="جعبه"
+        )
+
+        self.tree.heading(
+            "category",
+            text="دسته"
+        )
+
+        self.tree.pack(
+            fill="both",
+            expand=True
+        )
+
+        buttons=tk.Frame(self)
+
+        buttons.pack()
+
+        tk.Button(
+            buttons,
+            text="ویرایش"
+        ).pack(side="right")
+
+        tk.Button(
+            buttons,
+            text="حذف"
+        ).pack(side="right")
+
+  
