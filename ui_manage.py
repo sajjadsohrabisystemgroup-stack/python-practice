@@ -112,7 +112,11 @@ class ManageFrame(tk.Frame):
     if not answer:
 
         return
+    for item in selected:
 
+        delete_card(item)
+
+    self.load_cards()
 
   def load_cards(self):
 
