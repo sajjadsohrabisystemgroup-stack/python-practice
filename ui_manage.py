@@ -83,11 +83,36 @@ class ManageFrame(tk.Frame):
             buttons,
             text="ویرایش"
         ).pack(side="right")
-
         tk.Button(
+        
             buttons,
-            text="حذف"
-        ).pack(side="right")
+        
+            text="حذف",
+        
+            command=self.remove_selected
+        
+        ).pack(
+            side="right"
+        )
+  def remove_selected(self):
+
+    selected = self.tree.selection()
+
+    if not selected:
+
+        return
+            answer = messagebox.askyesno(
+
+        "حذف",
+
+        "کارت حذف شود؟"
+
+    )
+
+    if not answer:
+
+        return
+
 
   def load_cards(self):
 
