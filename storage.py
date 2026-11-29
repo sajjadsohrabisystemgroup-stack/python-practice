@@ -71,3 +71,50 @@ def save_data(data):
             ensure_ascii=False,
             indent=4
         )
+
+def get_cards():
+
+    data = load_data()
+
+    return data.get(
+        "cards",
+        []
+    )
+
+def add_card(card):
+
+    data = load_data()
+
+    cards = data.get(
+        "cards",
+        []
+    )
+
+    cards.append(card)
+
+    data["cards"] = cards
+
+    save_data(data)
+
+def delete_card(card_id):
+
+    data = load_data()
+
+    cards = data.get(
+        "cards",
+        []
+    )
+
+    cards = [
+
+        c
+
+        for c in cards
+
+        if c["id"] != card_id
+
+    ]
+
+    data["cards"] = cards
+
+    save_data(data)
