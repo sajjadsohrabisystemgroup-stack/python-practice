@@ -9,6 +9,7 @@ DATA_FILE = os.path.join(
     DATA_DIR,
     "leitner_data.json"
 )
+
 def initialize_storage():
 
     os.makedirs(
@@ -39,7 +40,8 @@ def initialize_storage():
         ),
         exist_ok=True
     )
-  def load_data():
+
+def load_data():
 
     if not os.path.exists(
             DATA_FILE):
@@ -55,7 +57,7 @@ def initialize_storage():
     ) as f:
 
         return json.load(f)
-      def save_data(data):
+def save_data(data):
 
     with open(
             DATA_FILE,
@@ -69,4 +71,3 @@ def initialize_storage():
             ensure_ascii=False,
             indent=4
         )
-      
