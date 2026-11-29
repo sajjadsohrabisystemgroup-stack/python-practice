@@ -22,6 +22,7 @@ No setup needed. Each badge opens the file in a free online Python editor and ru
 | [`main.py`](./main.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/main.py) |
 | [`ocr_tools.py`](./ocr_tools.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/ocr_tools.py) |
 | [`review_engine.py`](./review_engine.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/review_engine.py) |
+| [`smart_import.py`](./smart_import.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/smart_import.py) |
 | [`storage.py`](./storage.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/storage.py) |
 | [`ui_add_card.py`](./ui_add_card.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/ui_add_card.py) |
 | [`ui_main.py`](./ui_main.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/ui_main.py) |
