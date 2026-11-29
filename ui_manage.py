@@ -89,4 +89,31 @@ class ManageFrame(tk.Frame):
             text="حذف"
         ).pack(side="right")
 
-  
+  def load_cards(self):
+
+    for item in self.tree.get_children():
+
+        self.tree.delete(item)
+
+    cards = get_cards()
+    for card in cards:
+
+        self.tree.insert(
+
+            "",
+
+            "end",
+
+            iid=card["id"],
+
+            values=(
+
+                card["front"],
+
+                card["box"],
+
+                card["tag"]
+
+            )
+
+        )
