@@ -1,7 +1,10 @@
 # -*- coding: utf-8 -*-
+import time
 
-from config import INTERVALS
-from config import DAY_MS
+from config import (
+    INTERVALS,
+    DAY_MS
+)
 
 def answer_correct(card):
 
@@ -23,4 +26,9 @@ def answer_wrong(card):
     card["due"] += (
         INTERVALS[0]
         *DAY_MS
+    )
+def now_ms():
+
+    return int(
+        time.time()*1000
     )
