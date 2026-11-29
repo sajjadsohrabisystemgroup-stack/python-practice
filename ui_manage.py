@@ -1,18 +1,25 @@
 # -*- coding: utf-8 -*-
+from storage import (
+    get_cards,
+    delete_card
+)
 
+from tkinter import messagebox
 import tkinter as tk
 from tkinter import ttk
 
 class ManageFrame(tk.Frame):
 
     def __init__(
-            self,
-            parent
+        self,
+        parent
     ):
 
         super().__init__(parent)
 
         self.build_ui()
+
+        self.load_cards()
 
     def build_ui(self):
 
