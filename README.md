@@ -23,6 +23,7 @@ No setup needed. Each badge opens the file in a free online Python editor and ru
 | [`ocr_tools.py`](./ocr_tools.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/ocr_tools.py) |
 | [`review_engine.py`](./review_engine.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/review_engine.py) |
 | [`storage.py`](./storage.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/storage.py) |
+| [`ui_add_card.py`](./ui_add_card.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/ui_add_card.py) |
 | [`ui_main.py`](./ui_main.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/ui_main.py) |
 | [`ui_review.py`](./ui_review.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/ui_review.py) |
 
