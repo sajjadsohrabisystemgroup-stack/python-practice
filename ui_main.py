@@ -78,7 +78,13 @@ class LeitnerApp(tk.Tk):
 
             frame.pack_forget()
 
-        self.tabs[key].pack(
-            fill="both",
-            expand=True
-        )
+if key=="manage":
+
+    self.tabs["manage"].load_cards()
+self.tabs[key].pack(
+
+    fill="both",
+
+    expand=True
+
+)
