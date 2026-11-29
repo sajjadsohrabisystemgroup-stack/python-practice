@@ -94,39 +94,41 @@ class ReviewFrame(tk.Frame):
 
         row.pack(pady=10)
 
-        tk.Button(
+            tk.Button(
+            
+                row,
+            
+                text="غلط",
+            
+                bg="red",
+            
+                fg="white",
+            
+                width=15,
+            
+                command=self.mark_wrong
+            
+            ).pack(
+                side="right"
+            )
 
-            row,
-
-            text="غلط",
-
-            bg="red",
-
-            fg="white",
-
-            width=15
-
-        ).pack(
-            side="right",
-            padx=5
-        )
-
-        tk.Button(
-
-            row,
-
-            text="درست",
-
-            bg="green",
-
-            fg="white",
-
-            width=15
-
-        ).pack(
-            side="right",
-            padx=5
-        )
+            tk.Button(
+            
+                row,
+            
+                text="درست",
+            
+                bg="green",
+            
+                fg="white",
+            
+                width=15,
+            
+                command=self.mark_correct
+            
+            ).pack(
+                side="right"
+            )
     def load_session(self):
     
         cards = get_cards()
