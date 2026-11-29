@@ -118,3 +118,23 @@ def delete_card(card_id):
     data["cards"] = cards
 
     save_data(data)
+def update_card(card_id,new_card):
+
+    data = load_data()
+
+    cards = data.get(
+        "cards",
+        []
+    )
+
+    for i,card in enumerate(cards):
+
+        if card["id"] == card_id:
+
+            cards[i] = new_card
+
+            break
+
+    data["cards"] = cards
+
+    save_data(data)
