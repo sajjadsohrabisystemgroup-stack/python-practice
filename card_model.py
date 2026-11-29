@@ -10,31 +10,31 @@ def now_ms():
         time.time()*1000
     )
 
-
 def create_card(
-        front,
-        back,
-        tag=""
+    front,
+    back,
+    tag=""
 ):
 
     return {
 
-        "id":
-        f"c{now_ms()}_{random.randint(1000,9999)}",
+        "id": generate_id(),
 
-        "front":front,
+        "front": front,
 
-        "back":back,
+        "back": back,
 
-        "tag":tag,
+        "tag": tag,
 
-        "links":[],
+        "box": 1,
 
-        "attachments":[],
+        "due": now_ms(),
 
-        "box":1,
+        "created": now_ms(),
 
-        "due":now_ms(),
+        "attachments": [],
 
-        "created":now_ms()
+        "links": [],
+
+        "font": "Tahoma"
     }
