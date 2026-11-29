@@ -7,7 +7,14 @@ from storage import add_card
 import tkinter as tk
 from tkinter import ttk
 from categories import CATEGORIES
+from tkinter import filedialog
 
+from smart_import import *
+
+from storage import (
+    load_data,
+    save_data
+)
 class AddCardFrame(tk.Frame):
 
     def __init__(
@@ -98,6 +105,78 @@ def build_ui(self):
     ).pack(
         pady=10
     )
+        tk.Button(
+    
+        self,
+    
+        text="ایمپورت هوشمند",
+    
+        command=self.smart_import
+    
+    ).pack(
+        pady=5
+    )
+def smart_import(self):
+
+    path=filedialog.askopenfilename()
+
+    if not path:
+
+        return
+    ext=os.path.splitext(
+        path
+    )[1].lower()
+    cards=[]
+    if ext==".txt":
+
+        cards=import_txt_cards(
+            path
+        )
+    elif ext==".docx":
+
+        cards=import_docx_cards(
+            path
+        )
+    elif ext==".pdf":
+
+        cards=import_pdf_cards(
+            path
+        )
+    elif ext in (
+        ".html",
+        ".htm"
+    ):
+
+        cards=import_html_cards(
+            path
+        )
+    elif ext in (
+        ".png",
+        ".jpg",
+        ".jpeg",
+        ".bmp",
+        ".gif",
+        ".webp"
+    ):
+
+        cards=import_image_cards(
+            path
+        )
+    elif ext==".xlsx":
+
+        from import_excel import import_xlsx
+
+        cards=import_xlsx(path)
+    elif ext==".csv":
+
+        from import_excel import import_csv
+
+        cards=import_csv(path)
+    data=load_data()
+
+    data["cards"].extend(cards)
+
+    save_data(data)
 
 def save_card(self):
 
