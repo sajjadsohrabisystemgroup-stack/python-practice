@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 from storage import (
     get_cards,
-    delete_card
+    delete_card,
+    update_card
 )
 
 from tkinter import messagebox
@@ -10,6 +11,9 @@ from tkinter import ttk
 
 class ManageFrame(tk.Frame):
 
+    
+    
+    
     def __init__(
         self,
         parent
@@ -20,7 +24,118 @@ class ManageFrame(tk.Frame):
         self.build_ui()
 
         self.load_cards()
+    def edit_selected(self):
 
+    selected = self.tree.selection()
+
+    if not selected:
+
+        return
+        card_id = selected[0]
+
+    cards = get_cards()
+
+    target = None
+
+    for card in cards:
+
+        if card["id"] == card_id:
+
+            target = card
+
+            break
+
+    if target is None:
+
+        return
+        win = tk.Toplevel(self)
+
+    win.title("ویرایش کارت")
+
+    win.geometry("700x500")
+        tk.Label(
+        win,
+        text="سوال"
+    ).pack()
+
+    txt_front = tk.Text(
+        win,
+        height=6
+    )
+
+    txt_front.pack(
+        fill="x"
+    )
+
+    txt_front.insert(
+        "1.0",
+        target["front"]
+    )
+    tk.Label(
+        win,
+        text="جواب"
+    ).pack()
+
+    txt_back = tk.Text(
+        win,
+        height=6
+    )
+
+    txt_back.pack(
+        fill="x"
+    )
+
+    txt_back.insert(
+        "1.0",
+        target["back"]
+    )
+    tk.Label(
+        win,
+        text="دسته"
+    ).pack()
+
+    category = ttk.Entry(win)
+
+    category.pack(
+        fill="x"
+    )
+
+    category.insert(
+        0,
+        target["tag"]
+    )
+    def save_changes():
+
+        target["front"] = txt_front.get(
+            "1.0",
+            "end"
+        ).strip()
+
+        target["back"] = txt_back.get(
+            "1.0",
+            "end"
+        ).strip()
+
+        target["tag"] = category.get()
+                update_card(
+            card_id,
+            target
+        )
+
+        self.load_cards()
+
+        win.destroy()
+    tk.Button(
+
+        win,
+
+        text="ذخیره تغییرات",
+
+        command=save_changes
+
+    ).pack(
+        pady=10
+    )
     def build_ui(self):
 
         tk.Label(
@@ -80,9 +195,16 @@ class ManageFrame(tk.Frame):
         buttons.pack()
 
         tk.Button(
+        
             buttons,
-            text="ویرایش"
-        ).pack(side="right")
+        
+            text="ویرایش",
+        
+            command=self.edit_selected
+        
+        ).pack(
+            side="right"
+        )
         tk.Button(
         
             buttons,
