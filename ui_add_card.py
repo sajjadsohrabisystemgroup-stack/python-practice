@@ -2,7 +2,7 @@
 from tkinter import messagebox
 
 from card_model import create_card
-
+from tkinter import filedialog
 from storage import add_card
 import tkinter as tk
 from tkinter import ttk
@@ -105,7 +105,17 @@ def build_ui(self):
     ).pack(
         pady=10
     )
-        tk.Button(
+    tk.Button(
+    
+        self,
+    
+        text="افزودن پیوست",
+    
+        command=self.add_attachment
+    
+    ).pack()   
+             self.pending_files=[]   
+    tk.Button(
     
         self,
     
@@ -178,6 +188,15 @@ def smart_import(self):
 
     save_data(data)
 
+def add_attachment(self):
+
+    files = filedialog.askopenfilenames()
+
+    self.pending_files.extend(
+        files
+    )
+
+
 def save_card(self):
 
     front = self.front.get(
@@ -235,3 +254,6 @@ def save_card(self):
         "ثبت شد",
         "کارت ذخیره شد"
     )
+card["attachments"] = list(
+    self.pending_files
+)
