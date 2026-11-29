@@ -1,4 +1,8 @@
 # -*- coding: utf-8 -*-
+self.review_cards = []
+
+self.index = 0
+self.load_session()
 from storage import (
     get_cards,
     save_data,
@@ -123,15 +127,115 @@ class ReviewFrame(tk.Frame):
             side="right",
             padx=5
         )
-
-    def show_answer(self):
-
-        if self.current_card:
-
-            self.answer.config(
-
-                text=self.current_card["back"]
-
+    def load_session(self):
+    
+        cards = get_cards()
+    
+        self.review_cards = due_cards(
+            cards
+        )
+    
+        self.index = 0
+    
+        self.show_current()
+    def show_current(self):
+    
+        if not self.review_cards:
+    
+            self.question.config(
+    
+                text="هیچ کارت آماده مروری وجود ندارد"
+    
             )
+    
+            self.answer.config(
+                text=""
+            )
+    
+            return
+                        if self.index >= len(
+                    self.review_cards
+            ):
+        
+                self.question.config(
+        
+                    text="جلسه مرور تمام شد"
+        
+                )
+        
+                self.answer.config(
+                    text=""
+                )
+        
+                return
+                                card = self.review_cards[
+                    self.index
+                ]
+            
+                self.current_card = card
+            
+                self.question.config(
+            
+                    text=card["front"]
+            
+                )
+            
+                self.answer.config(
+                    text=""
+                )
+    def save_card_change(self):
+
+    data = load_data()
+
+    cards = data["cards"]
+        for i,c in enumerate(cards):
+
+        if c["id"] == self.current_card["id"]:
+
+            cards[i] = self.current_card
+
+            break
+                save_data(data)
+    def mark_correct(self):
+    
+        if not self.current_card:
+    
+            return
+    
+        answer_correct(
+            self.current_card
+        )
+    
+        self.save_card_change()
+    
+        self.index += 1
+    
+        self.show_current()
+    def mark_wrong(self):
+        
+            if not self.current_card:
+        
+                return
+        
+            answer_wrong(
+                self.current_card
+            )
+        
+            self.save_card_change()
+        
+            self.index += 1
+        
+            self.show_current()
+    def show_answer(self):
+    
+        if not self.current_card:
+    
+            return
+    
+        self.answer.config(
+    
+            text=self.current_card["back"]
+    
+        )
 
   
