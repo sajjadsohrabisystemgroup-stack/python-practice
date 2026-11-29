@@ -19,80 +19,140 @@ class AddCardFrame(tk.Frame):
 
         self.build_ui()
 
-    def build_ui(self):
+def build_ui(self):
 
-        tk.Label(
+    tk.Label(
 
-            self,
+        self,
 
-            text="سوال"
+        text="سوال"
 
-        ).pack()
+    ).pack()
 
-        self.front=tk.Text(
+    self.front=tk.Text(
 
-            self,
+        self,
 
-            height=5
+        height=5
 
+    )
+
+    self.front.pack(
+        fill="x",
+        padx=10
+    )
+
+    tk.Label(
+
+        self,
+
+        text="جواب"
+
+    ).pack()
+
+    self.back=tk.Text(
+
+        self,
+
+        height=5
+
+    )
+
+    self.back.pack(
+        fill="x",
+        padx=10
+    )
+
+    self.category=ttk.Combobox(
+
+        self,
+
+        values=CATEGORIES
+
+    )
+
+    self.category.pack(
+        fill="x",
+        padx=10,
+        pady=5
+    )
+
+    tk.Button(
+
+        self,
+
+        text="انتخاب فایل"
+
+    ).pack(
+        pady=5
+    )
+
+    tk.Button(
+    
+        self,
+    
+        text="ثبت کارت",
+    
+        command=self.save_card
+    
+    ).pack(
+        pady=10
+    )
+
+def save_card(self):
+
+    front = self.front.get(
+        "1.0",
+        "end"
+    ).strip()
+
+    back = self.back.get(
+        "1.0",
+        "end"
+    ).strip()
+
+    tag = self.category.get()
+    if not front:
+
+        messagebox.showwarning(
+            "خطا",
+            "سوال وارد نشده"
         )
 
-        self.front.pack(
-            fill="x",
-            padx=10
-        )
+    return
+    if not back:
 
-        tk.Label(
+    messagebox.showwarning(
+        "خطا",
+        "جواب وارد نشده"
+    )
 
-            self,
+    return
 
-            text="جواب"
+    card = create_card(
 
-        ).pack()
+        front,
 
-        self.back=tk.Text(
+        back,
 
-            self,
+        tag
 
-            height=5
+    )
 
-        )
+    add_card(card)
 
-        self.back.pack(
-            fill="x",
-            padx=10
-        )
+    self.front.delete(
+        "1.0",
+        "end"
+    )
 
-        self.category=ttk.Combobox(
+    self.back.delete(
+        "1.0",
+        "end"
+    )
 
-            self,
-
-            values=CATEGORIES
-
-        )
-
-        self.category.pack(
-            fill="x",
-            padx=10,
-            pady=5
-        )
-
-        tk.Button(
-
-            self,
-
-            text="انتخاب فایل"
-
-        ).pack(
-            pady=5
-        )
-
-        tk.Button(
-
-            self,
-
-            text="ثبت کارت"
-
-        ).pack(
-            pady=10
-        )
+    self.category.set("")
+    messagebox.showinfo(
+        "ثبت شد",
+        "کارت ذخیره شد"
+    )
