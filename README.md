@@ -13,6 +13,7 @@ No setup needed. Each badge opens the file in a free online Python editor and ru
 | [`categories.py`](./categories.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/categories.py) |
 | [`config.py`](./config.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/config.py) |
 | [`import_docx.py`](./import_docx.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/import_docx.py) |
+| [`import_html.py`](./import_html.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/import_html.py) |
 | [`import_pdf.py`](./import_pdf.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/import_pdf.py) |
 | [`import_txt.py`](./import_txt.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/import_txt.py) |
 | [`ocr_tools.py`](./ocr_tools.py) | [![Run in Python Compiler](https://pythoncompiler.io/badge-run.svg)](https://pythoncompiler.io/?gh=sajjadsohrabisystemgroup-stack/python-practice/main/ocr_tools.py) |
